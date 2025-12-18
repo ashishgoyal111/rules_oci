@@ -130,6 +130,7 @@ def _calculate_descriptor(ctx, idx, layer, zstd, jq, coreutils, regctl):
             coreutils.coreutils_info.bin,
             regctl.regctl_info.binary,
         ],
+        toolchain = None,
         mnemonic = "OCIDescriptor",
         progress_message = "OCI Descriptor %{input}",
     )
